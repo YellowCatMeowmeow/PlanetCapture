@@ -1,0 +1,48 @@
+[package]
+name = "planetcapture-app"
+default-run = "planetcapture-app"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+atomicwrites.workspace = true
+chrono = { version = "0.4", features = ["serde"] }
+crossbeam-channel.workspace = true
+eframe = "0.38"
+egui_dock = { version = "0.23", features = ["serde"] }
+getrandom = "0.2"
+image = { version = "0.25", default-features = false, features = ["jpeg", "png", "tiff"] }
+planetcapture-core = { path = "../core" }
+pbkdf2 = "0.12"
+base64 = "0.22"
+rcgen = { version = "0.14", default-features = false, features = ["aws_lc_rs", "pem", "x509-parser"] }
+reqwest = { version = "0.12", default-features = false, features = ["blocking", "rustls-tls-webpki-roots"] }
+rfd = "0.15"
+rsa = { version = "0.9", features = ["sha2"] }
+rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12"] }
+rustls-pemfile = "2"
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+x509-parser = "0.18"
+
+[[bin]]
+name = "planetcapture_ser_repair"
+path = "src/bin/ser_repair.rs"
+
+[[bin]]
+name = "planetcapture_ffmpeg_probe"
+path = "src/bin/ffmpeg_probe.rs"
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", features = [
+    "Win32_Foundation",
+    "Win32_Security_Cryptography",
+    "Win32_System_Memory",
+] }
+
+[dev-dependencies]
+tempfile = "3"

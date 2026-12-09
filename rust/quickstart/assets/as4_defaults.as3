@@ -1,0 +1,156 @@
+<AutoStakkert>
+AutoStakkert! Lucky Imaging software - machine- and human-readable session file
+System Information
+  QuickStart defaults
+  AutoStakkert 4.0.13
+  QuickStart
+  Windows
+  CPU
+  Memory
+  Current file: 
+
+Files
+
+Settings
+  _working_directory                                               
+  _file_id                                                         -1
+  _frames_count                                                    0
+  _as_version                                                      4.0.13
+  _menu_memory_usage_buffering                                     True
+  _menu_color                                                      Auto
+  _menu_advanced_store_settings                                    True
+  _menu_advanced_variable_transparency_recovery                    False
+  _menu_advanced_detect_abrupt_artifacts                           False
+  _menu_advanced_brute_force                                       False
+  _menu_advanced_ultra_smooth                                      False
+  _menu_advanced_discard_worst                                     False
+  _menu_advanced_discard_worst_ratio_to_keep                       0.99000
+  _experimental_rotation_observer_latitude                         0.00000
+  _experimental_rotation_object_altitude                           0.00000
+  _experimental_rotation_object_azimuth                            0.00000
+  _experimental_rotation_recording_duration                        0.00000
+  _experimental_rotation_first_frame                               0.00000
+  _experimental_rotation_last_frame                                0.00000
+  _experimental_rotation_enabled                                   False
+  _experimental_pre_processing_vertical_blur_enabled               False
+  _experimental_pre_processing_vertical_blur                       15.00000
+  _experimental_pre_processing_horizontal_blur_enabled             False
+  _experimental_pre_processing_horizontal_blur                     15.00000
+  _experimental_pre_processing_brightness_modifier                 10.00000
+  _experimental_pre_processing_only_horizontal                     False
+  _experimental_sigma_clipping                                     0
+  _experimental_row_column_calibration_fixed_background_value      10.00000
+  _experimental_row_column_calibration_offset_percentile_sampling  6.00000
+  _menu_image_calibration_column_noise                             False
+  _menu_image_calibration_row_noise                                False
+  _menu_image_calibration_new_background                           False
+  _menu_image_calibration_master_dark                              
+  _menu_image_calibration_master_flat                              
+  _menu_image_calibration_dead_pixel_map                           
+  _expand_min                                                      0
+  _expand_max                                                      9999999
+  _expand_num_frames                                               20
+  _expand_between                                                  5
+  _expand_active                                                   0
+  _limit_min                                                       0
+  _limit_max                                                       850000
+  _limit_active                                                    False
+  _stabilization_type                                              Surface
+  _stabilization_surface_find_anchor                               True
+  _stabilization_surface_improved_tracking                         True
+  _stabilization_surface_expand                                    True
+  _stabilization_planet_dynamic                                    True
+  _stabilization_planet_threshold                                  5
+  _quality_type                                                    Gradient
+  _quality_gradient_noise_robust                                   3
+  _quality_gradient_local                                          True
+  _quality_auto                                                    True
+  _reference_last_stack                                            False
+  _reference_size_auto                                             True
+  _reference_size_manual                                           False
+  _reference_size_percentage                                       False
+  _reference_num_frames                                            192
+  _reference_midpoint_percentage                                   75
+  _status_num_cores                                                8
+  _stack_type                                                      tif
+  _stack_force_rgb                                                 False
+  _stack_tif_options                                               Uncompressed
+  _stack_frames_percentage_1                                       25
+  _stack_frames_percentage_2                                       0
+  _stack_frames_percentage_3                                       0
+  _stack_frames_percentage_4                                       0
+  _stack_frames_num_1                                              0
+  _stack_frames_num_2                                              0
+  _stack_frames_num_3                                              0
+  _stack_frames_num_4                                              0
+  _stack_normalize_stack                                           True
+  _stack_normalize_stack_independant_rgb                           False
+  _stack_normalize_stack_percentage                                70
+  _stack_sharpened                                                 False
+  _stack_sharpened_raw_blend                                       10
+  _stack_rgb_align                                                 True
+  _stack_output_prefix                                             
+  _stack_save_in_folders                                           True
+  _stack_send_to_photoviewer                                       False
+  _stack_send_to_photoshop                                         False
+  _stack_send_to_registax                                          False
+  _stack_send_to_detect                                            False
+  _stack_send_to_detect_settings                                   -automatic -noreprocessing
+  _stack_send_to_detect_exe                                        detect.exe
+  _stack_filename_single_format                                    [bn] [ff] [li] [ei] AS_[sc] [qe] [ac] [ri] [rs]
+  _stack_filename_folder                                           AS_[sc]
+  _stack_filename_folder_format                                    [bn] [ff] [li] [ei] [qe] [ac] [ri] [rs]
+  _stack_filename_sc_f                                             F
+  _stack_filename_sc_p                                             P
+  _stack_filename_qe_gradient                                      grad
+  _stack_filename_qe_laplace                                       lapl
+  _stack_filename_ac                                               ap
+  _stack_filename_ri_none                                          
+  _stack_filename_ri_drizzle15                                     Drizzle15
+  _stack_filename_ri_drizzle30                                     Drizzle30
+  _stack_filename_ri_resample20                                    Resample20
+  _stack_filename_rs_raw                                           
+  _stack_filename_rs_conv                                          conv
+  _stack_filename_ei_none                                          
+  _stack_filename_ei_expand                                        expand
+  _stack_filename_li_none                                          
+  _stack_filename_li_limit                                         limit
+  _stack_filename_delimiter                                        _
+  _stack_filename_delimiter_only_non_empty                         True
+  _stack_filename_lg_local                                         local
+  _stack_filename_lg_global                                        global
+  _advanced_drizzle_resample                                       None
+  _frameview_size_width                                            253
+  _frameview_size_height                                           253
+  _frameview_size_remember                                         False
+  _frameview_size_offset_x                                         0
+  _frameview_size_offset_y                                         0
+  _frameview_anchor_offset_x                                       0
+  _frameview_anchor_offset_y                                       0
+  _frameview_anchor_size_divider                                   8
+  _frameview_visualisation_draw_aps                                True
+  _frameview_visualisation_draw_hist                               True
+  _frameview_scaling_auto                                          True
+  _frameview_scaling_range                                         0
+  _frameview_zoom                                                  4
+  _frameview_ap_size                                               48
+  _frameview_ap_min_bright                                         10
+  _frameview_ap_close_to_edge                                      False
+  _frameview_ap_replace                                            True
+  _frameview_ap_double_ap_grid                                     True
+  _browse_rad_sequences                                            True
+  _browse_rad_images                                               False
+  _browse_rad_image_folders                                        False
+  _browse_rad_as3                                                  False
+  _browse_check_seq_avi                                            True
+  _browse_check_seq_ser                                            True
+  _browse_check_seq_mp4                                            False
+  _browse_check_clear_ap                                           False
+  _browse_check_png                                                True
+  _browse_check_tiff                                               True
+  _browse_check_jpeg                                               False
+  _browse_check_bmp                                                False
+  _browse_check_fits                                               True
+Footer 
+   Session file written by PlanetCapture QuickStart
+</AutoStakkert>

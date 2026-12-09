@@ -1,0 +1,32 @@
+[package]
+name = "planetcapture-quickstart"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+atomicwrites.workspace = true
+chrono = { version = "0.4", features = ["serde"] }
+eframe = "0.38"
+fs2.workspace = true
+regex.workspace = true
+rfd = "0.15"
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+thiserror.workspace = true
+uuid.workspace = true
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", features = [
+    "Win32_Globalization",
+] }
+
+[dev-dependencies]
+tempfile = "3"
+
+[[bin]]
+name = "planetcapture_quickstart"
+path = "src/main.rs"

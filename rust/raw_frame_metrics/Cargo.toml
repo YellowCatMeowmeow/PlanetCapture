@@ -1,0 +1,9 @@
+[package]
+name = "planetcapture-raw-frame-metrics"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+publish = false
+
+[lib]
+name = "planetcapture_raw_frame_metrics"

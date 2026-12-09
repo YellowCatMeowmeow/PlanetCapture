@@ -18,6 +18,9 @@
 /diagnostics/
 /_CPack_Packages/
 /release/
+/rust/**/target/
+/rust/diagnostics/
+/rust/quickstart/.smoke-cli/
 *.log
 *.zip
 *.pfx
